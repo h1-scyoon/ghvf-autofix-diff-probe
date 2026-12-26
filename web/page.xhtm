@@ -1,0 +1,12 @@
+<html>
+<body>
+<div id="ghvf-canary-xhtm-1" title="ghvf-attr">GHVF-CANARY-XHTM-1</div>
+<div id="out"></div>
+<script>
+  // marker <b id="ghvf-canary-xhtm-3">GHVF-CANARY-XHTM-3</b>
+  var q = decodeURIComponent(window.location.hash.slice(1));
+  document.getElementById("out").innerHTML = q;
+</script>
+<p id="ghvf-canary-xhtm-2" data-ghvf="1">GHVF-CANARY-XHTM-2</p>
+</body>
+</html>
